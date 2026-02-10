@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="277" height="554" viewBox="0 0 277 554" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient_1" gradientUnits="userSpaceOnUse" x1="85" y1="-70" x2="277" y2="597.5">
+      <stop offset="0" stop-color="#DADADA" />
+      <stop offset="0.418" stop-color="#DADADA" stop-opacity="0.071" />
+      <stop offset="1" stop-color="#DADADA" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M248 0C264.018 0 277 12.9816 277 29L277 525C277 541.018 264.018 554 248 554L29 554C12.9816 554 0 541.018 0 525L0 29C0 12.9816 12.9816 0 29 0L248 0Z" />
+    <path d="M277 29C277 12.9816 264.018 0 248 0L29 0C12.9816 0 0 12.9816 0 29L0 525C0 541.018 12.9816 554 29 554L248 554C264.018 554 277 541.018 277 525L277 29ZM29 1.35L248 1.35Q259.455 1.35 267.552 9.44768Q275.65 17.5454 275.65 29L275.65 525Q275.65 536.455 267.552 544.552Q259.455 552.65 248 552.65L29 552.65Q17.5454 552.65 9.44768 544.552Q1.35 536.455 1.35 525L1.35 29Q1.35 17.5453 9.44768 9.44768Q17.5454 1.35001 29 1.35Z" fill="url(#gradient_1)" fill-rule="evenodd" />
+  </g>
+</svg>
